@@ -8,3 +8,4 @@
 
 *Tech Systems*
 * [[Dependence Injection]]
+* [[Static data workflow]]
