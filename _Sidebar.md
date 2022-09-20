@@ -7,4 +7,4 @@
 * [[Game Ability System]]
 
 *Tech Systems*
-* [[Injection Dependence]]
+* [[Dependence Injection]]
