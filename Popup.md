@@ -1,0 +1,5 @@
+## Implement a basic Popup UI
+The first steps to create a basic Popup UI
+1. Create a prefab variant from [UIBasePopup](https://github.com/mechmasterstudio/mech-game/blob/develop/MechMaster/Assets/Prefabs/UIPrefabs/RootPrefab/UIBasePopup.prefab)
+2. Create a view class that inherits from [BaseView](https://github.com/mechmasterstudio/mech-game/blob/develop/MechMaster/Assets/Scripts/Core/ScreenFlow/BaseScreen/View/BaseView.cs) and attach it to the prefab created above.
+3. Create a popup presenter class that inherits from [BasePopupPresenter](https://github.com/mechmasterstudio/mech-game/blob/develop/MechMaster/Assets/Scripts/Core/ScreenFlow/BaseScreen/Presenter/BasePopupPresenter.cs) with type of the view created above and add [PopupInfo attribute](https://github.com/mechmasterstudio/mech-game/blob/eab07b0c2b685e85abd9ee8392ff326f158e53e5/MechMaster/Assets/Scripts/Core/ScreenFlow/BaseScreen/Presenter/ScreenInfoAttribute.cs#L18) where value of `AddressableScreenPath  ` is the name of the prefab created above.

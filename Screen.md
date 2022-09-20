@@ -1,0 +1,5 @@
+## Implement a basic screen UI
+The first steps to create a basic screen UI
+1. Create a prefab variant from [UIBaseScreen](https://github.com/mechmasterstudio/mech-game/blob/develop/MechMaster/Assets/Prefabs/UIPrefabs/RootPrefab/UIBaseScreen.prefab)
+2. Create a view class that inherits from [BaseView](https://github.com/mechmasterstudio/mech-game/blob/develop/MechMaster/Assets/Scripts/Core/ScreenFlow/BaseScreen/View/BaseView.cs) and attach it to the prefab created above.
+3. Create a presenter class that inherits from [BaseScreenPresenter](https://github.com/mechmasterstudio/mech-game/blob/develop/MechMaster/Assets/Scripts/Core/ScreenFlow/BaseScreen/Presenter/BaseScreenPresenter.cs) with type of the view created above and add [ScreenInfo attribute](https://github.com/mechmasterstudio/mech-game/blob/develop/MechMaster/Assets/Scripts/Core/ScreenFlow/BaseScreen/Presenter/ScreenInfoAttribute.cs) where value of `AddressableScreenPath  ` is the name of the prefab created above.
