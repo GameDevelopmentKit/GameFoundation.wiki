@@ -5,7 +5,7 @@
 - Supports many data types, highly extendable
 - We have a continuous working process that works for blueprint editors, and programmers.
 
-# Flow
+# Workflow
 
 ![image](https://user-images.githubusercontent.com/16059810/191197148-a1447c55-011f-444f-996a-8f292f8ba730.png)
 
@@ -31,9 +31,13 @@ Blueprints have to be registered in build configuration file as well ![image](ht
 
 6. New blueprints are now ready to use
 
-# Naming
+# Usage
+## Naming
 - Class that represents for whole blueprint sheet: [Blueprint_Name]Blueprint
 - Class that represents each record in that sheet: [Blueprint_Name]BlueprintRecord
+## Create blueprint
+1. With row-based header fields
+ * Create a class inherited from GenericBlueprintReaderByRow<TKey, TValue>
 
 for example:
 
