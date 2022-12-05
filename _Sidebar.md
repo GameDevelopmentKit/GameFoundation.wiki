@@ -8,5 +8,5 @@
 
 *Tech Systems*
 * [[Dependence Injection]]
-* [[Static data workflow]]
+* [[Static data workflow(Blueprint)]]
 * [[Packages and Plugins]]
